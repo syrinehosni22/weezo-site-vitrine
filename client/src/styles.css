@@ -237,3 +237,22 @@ button { font: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition: none !important; }
 }
+
+/* Mentions légales */
+.legal { padding: 140px 0 100px; }
+.legal__inner { max-width: 860px; }
+.legal__back { display: inline-block; margin-bottom: 36px; font-size: 14px; color: var(--muted); }
+.legal__back:hover { color: var(--ink); }
+.legal__updated { font-size: 14px; margin-bottom: 36px; }
+.legal__card { padding: 44px 48px; }
+.legal__card h2 { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 36px 0 12px; }
+.legal__card h2:first-child { margin-top: 0; }
+.legal__card p { color: #3d3d3b; margin-bottom: 12px; }
+.legal__card a { text-decoration: underline; text-underline-offset: 3px; }
+.legal__card ul { list-style: none; border-top: 1px solid #e2e2df; margin: 8px 0 12px; }
+.legal__card li { display: grid; grid-template-columns: 220px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid #e2e2df; }
+.legal__card li span { color: var(--muted); font-size: 14px; }
+@media (max-width: 640px) {
+  .legal__card { padding: 28px 22px; }
+  .legal__card li { grid-template-columns: 1fr; gap: 2px; }
+}
