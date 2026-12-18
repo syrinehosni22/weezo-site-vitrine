@@ -12,17 +12,17 @@ export function Navbar() {
     window.addEventListener('scroll', onScroll);
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
-  const links = [['#fonctionnement', 'Comment ça marche'], ['#fonctionnalites', 'Fonctionnalités'], ['#demo', 'Démo'], ['#apercu', 'Aperçu'], ['#contact', 'Contact']];
+  const links = [['/#fonctionnement', 'Comment ça marche'], ['/#fonctionnalites', 'Fonctionnalités'], ['/#demo', 'Démo'], ['/#apercu', 'Aperçu'], ['/#contact', 'Contact']];
   return (
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="container nav__inner">
-        <a href="#top" className="logo">weezo<span>.</span></a>
+        <a href="/" className="logo">weezo<span>.</span></a>
         <nav className={`nav__links ${open ? 'is-open' : ''}`}>
           {links.map(([href, label]) => (
             <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
           ))}
         </nav>
-        <a href="#telecharger" className="btn btn--dark btn--sm nav__cta">Télécharger</a>
+        <a href="/#telecharger" className="btn btn--dark btn--sm nav__cta">Télécharger</a>
         <button className="nav__burger" aria-label="Menu" onClick={() => setOpen(!open)}>
           <span /><span />
         </button>
@@ -229,12 +229,11 @@ export function Footer() {
   return (
     <footer className="footer">
       <div className="container footer__inner">
-        <a href="#top" className="logo">weezo<span>.</span></a>
-        <p>© {new Date().getFullYear()} Weezo · Lamplight Mobile Systems. Tous droits réservés.</p>
+        <a href="/" className="logo">weezo<span>.</span></a>
+        <p>© {new Date().getFullYear()} Weezo · édité par Lace-X. Tous droits réservés.</p>
         <nav>
-          <a href="#contact">Contact</a>
-          <a href="#">Mentions légales</a>
-          <a href="#">Confidentialité</a>
+          <a href="/#contact">Contact</a>
+          <a href="/mentions-legales">Mentions légales</a>
         </nav>
       </div>
     </footer>
